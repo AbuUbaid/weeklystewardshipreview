@@ -4,7 +4,7 @@ export function StewardFramework({ onNext }: { onNext: () => void }) {
   return (
     <>
       <div className="card">
-        <div className="eyebrow">The Core Framework</div>
+        <div className="eyebrow">STEP 1 OF 4 — THE STEWARD</div>
         <h2>What is Stewardship?</h2>
         <p className="lede" style={{ marginTop: 6 }}>The Measure of a Man</p>
         <p>
@@ -39,10 +39,10 @@ export function StewardFramework({ onNext }: { onNext: () => void }) {
         <h2>How the weekly cycle works</h2>
         <div className="menu" style={{ marginTop: 10 }}>
           {[
-            ['1', 'Foundations (always)', 'Complete your 3 foundation habits for each F every week. They are your baseline.'],
-            ['2', 'Choose your focus', 'Every Sunday, select 1–2 targeted items per F from the Focus Engine to elevate this week.'],
-            ['3', 'Track your days', 'Fill the outer-ring boxes daily as you complete your commitments, to visualise held capacity.'],
-            ['4', 'Review & reflect', 'Every Sunday, reflect on where your equity leaked and set one firm intention for next week.'],
+            ['1', 'Lock in your baselines', 'Set your daily non-negotiables for each F. These baselines run automatically every single week.'],
+            ['2', 'Set your weekly targets', 'Every Sunday, select 1–2 focus habits per F from the Focus Engine to elevate your standard.'],
+            ['3', 'Log your daily execution', 'Tick your commitments daily. The wheel fills automatically to show your held capacity in real time.'],
+            ['4', 'Audit your week', 'Every Sunday, review where your energy leaked and lock in your firm commitment for the week ahead.'],
           ].map((x) => (
             <div className="hab" style={{ cursor: 'default' }} key={x[0]}>
               <span

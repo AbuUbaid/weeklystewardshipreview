@@ -93,20 +93,13 @@ button { font-family: inherit; }
   flex-wrap: wrap;
 }
 .logo {
-  font-family: var(--display);
-  font-size: 20px;
-  letter-spacing: 3px;
-  text-align: right;
-  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
 }
-.logo small {
-  display: block;
-  font-family: var(--sans);
-  font-size: 9px;
-  letter-spacing: 2.6px;
-  font-weight: 600;
-  opacity: .75;
-  margin-top: 3px;
+.logo-image {
+  width: 64px;
+  height: 64px;
 }
 
 /* ---------- Week bar ---------- */
@@ -205,12 +198,14 @@ button { font-family: inherit; }
   font-size: 13.5px;
   letter-spacing: .7px;
   line-height: 1.2;
+  display: block;
 }
 .step .d {
   font-size: 11.5px;
   color: var(--muted);
   line-height: 1.35;
-  margin-top: 2px;
+  margin-top: 6px;
+  display: block;
 }
 .step.active {
   border-color: var(--gold);

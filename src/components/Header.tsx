@@ -1,3 +1,5 @@
+import favicon from '/favicon.svg'
+
 export function Header() {
   return (
     <div className="masthead">
@@ -8,8 +10,7 @@ export function Header() {
           <div className="sub">A Practical Framework for the Five Fs</div>
         </div>
         <div className="logo">
-          COACH TAF
-          <small>IT'S YOUR TIME</small>
+          <img src={favicon} alt="Logo" className="logo-image" />
         </div>
       </div>
     </div>

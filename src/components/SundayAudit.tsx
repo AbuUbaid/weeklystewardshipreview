@@ -29,7 +29,7 @@ export function SundayAudit({
   return (
     <>
       <div className="card">
-        <div className="eyebrow">Every Sunday</div>
+        <div className="eyebrow">STEP 4 OF 4 — SUNDAY AUDIT</div>
         <h2>The Sunday Audit</h2>
         <p className="lede" style={{ marginTop: 4 }}>
           Complete filled boxes show your held capacity; blank gaps reveal your Operational Leaks.
