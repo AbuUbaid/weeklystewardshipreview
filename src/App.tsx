@@ -304,7 +304,7 @@ function App() {
     view = (
       <>
         <div className="card">
-          <div className="eyebrow">Page 1 · Execute &amp; Track</div>
+          <div className="eyebrow">STEP 3 OF 4 — STEWARD WHEEL</div>
           <h2>The Steward Wheel™</h2>
           <p className="lede" style={{ marginTop: 4 }}>
             Colour a box fully for full execution, half for partial effort, leave blank if missed. Blank gaps reveal your Operational Leaks.
@@ -388,7 +388,6 @@ function App() {
         onNext={nextWeek}
         onThis={thisWeek}
         onShare={() => setShareOpen(true)}
-        onPrint={() => window.print()}
         onBackup={handleBackup}
         onRestore={handleRestoreClick}
       />

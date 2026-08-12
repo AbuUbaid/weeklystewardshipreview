@@ -10,7 +10,6 @@ interface WeekControlsProps {
   onNext: () => void
   onThis: () => void
   onShare: () => void
-  onPrint: () => void
   onBackup: () => void
   onRestore: () => void
 }
@@ -23,7 +22,6 @@ export function WeekControls({
   onNext,
   onThis,
   onShare,
-  onPrint,
   onBackup,
   onRestore,
 }: WeekControlsProps) {
@@ -51,9 +49,8 @@ export function WeekControls({
       >
         Share with coach
       </button>
-      <button className="ghost no-print" onClick={onPrint}>Print</button>
-      <button className="ghost no-print" onClick={onBackup}>Backup</button>
-      <button className="ghost no-print" onClick={onRestore}>Restore</button>
+      <button className="ghost no-print" onClick={onBackup} title="Download backup of all data">Backup</button>
+      <button className="ghost no-print" onClick={onRestore} title="Restore data from backup file">Restore</button>
     </div>
   )
 }

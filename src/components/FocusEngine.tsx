@@ -36,7 +36,7 @@ export function FocusEngine({
   return (
     <>
       <div className="card">
-        <div className="eyebrow">Page 2 · Companion to The Steward Wheel™</div>
+        <div className="eyebrow">STEP 2 OF 4 — FOCUS ENGINE</div>
         <h2>The 5F Focus Engine™</h2>
         <p className="lede" style={{ marginTop: 4 }}>Strategic Habit Menu &amp; Weekly Target Selector</p>
         <div className="quote" style={{ fontSize: 15 }}>
@@ -47,10 +47,10 @@ export function FocusEngine({
 
       <div className="howto">
         <span className="k1">
-          <span className="bx on"></span> Tap a habit to keep it in your <b>weekly baseline</b>
+          <span className="bx on"></span> Tap checkbox to add to your <b>daily baseline checklist</b>
         </span>
         <span className="k1">
-          <span className="fchip on static">★</span> Tap the star to make it a <b>focus</b> for this week (max 2)
+          <span className="fchip on static">★</span> Tap star to highlight as a <b>primary weekly focus target</b> (max 2 per domain)
         </span>
       </div>
 
@@ -202,8 +202,8 @@ export function FocusEngine({
       })}
 
       <div className="targets-summary">
-        <div className="eyebrow" style={{ color: '#8A6B14' }}>Step 3 of the sheet</div>
-        <h3>My Weekly 5F Targets — once chosen, put these on your calendar</h3>
+        <div className="eyebrow" style={{ color: '#8A6B14' }}>STEP 2 SUMMARY</div>
+        <h3>MY WEEKLY 5F TARGETS — ADD THESE TO YOUR DAILY CALENDAR</h3>
         {DOMAINS.map((d, i) => {
           const val = targetText(week, d.key)
           return (
@@ -222,7 +222,7 @@ export function FocusEngine({
           ← Back to the framework
         </button>
         <button className="btn gold" onClick={onNext}>
-          Lock in & start tracking →
+          Lock in targets & view Steward Wheel →
         </button>
       </div>
     </>
